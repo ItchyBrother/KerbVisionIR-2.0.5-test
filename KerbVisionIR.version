@@ -1,0 +1,21 @@
+{
+    "NAME":  "KerbVisionIR",
+    "URL":  "https://raw.githubusercontent.com/FlyMaker-Games/SimpleNV/main/GameData/KerbVisionIR/KerbVisionIR.version",
+    "DOWNLOAD":  "https://github.com/FlyMaker-Games/SimpleNV/releases",
+    "CHANGE_LOG_URL":  "https://github.com/FlyMaker-Games/SimpleNV/blob/main/CHANGELOG.md",
+    "VERSION":  {
+                    "MAJOR":  2,
+                    "MINOR":  0,
+                    "PATCH":  5
+                },
+    "KSP_VERSION_MIN":  {
+                            "MAJOR":  1,
+                            "MINOR":  12,
+                            "PATCH":  3
+                        },
+    "KSP_VERSION_MAX":  {
+                            "MAJOR":  1,
+                            "MINOR":  12,
+                            "PATCH":  99
+                        }
+}
